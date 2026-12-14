@@ -1,7 +1,7 @@
-import {drive,near,bearing,ship,delta,sites,memories} from './dist/world.js';
+import {drive,near,bearing,ship,delta,sites,memories} from './world.js';
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
-let gates=JSON.parse(fs.readFileSync('dist/game.js','utf8').split('const gates=')[1].split(';')[0]);ship.menu=false;
+let gates=JSON.parse(fs.readFileSync('game.js','utf8').split('const gates=')[1].split(';')[0]);ship.menu=false;
 for(let [j,[dx,dz]] of gates.entries()){
  let [ox,oz]=gates[j-1]||[0,211],a=Math.atan2(dx-ox,oz-dz),t={dx,dz},n=0;
  while(n++<1500){
