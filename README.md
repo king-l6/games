@@ -24,7 +24,7 @@
 
 雨夜，电台收到了一段迟到八年的广播。驾驶小船穿过雾港，靠岸寻找线索，调准收音机的频率，听完那一夜的故事。
 
-[在线玩《雾港回声》](https://king-l6.github.io/games/echoes-in-the-fog/) · [查看源码](./echoes-in-the-fog/)
+在线玩(https://king-l6.github.io/games/echoes-in-the-fog/) 
 
 - W / S 前进或倒船，A / D 转舵，也可以用方向键
 - 按住 Shift 加速，空格刹船
