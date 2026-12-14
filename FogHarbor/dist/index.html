@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#091e2b">
+<title>雾港回声 · Echoes in the Fog</title>
+<link rel="preload" href="harbor.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="icon.svg">
+</head><body class="menu">
+<canvas id="ocean" aria-label="雾港三维海域，可拖动视角"></canvas>
+<div id="vignette"></div>
+<header id="tools">
+<button id="sound" class="ic" title="声音" aria-label="声音"></button>
+<button id="settings" class="ic" title="驾驶指南与设置" aria-label="驾驶指南与设置"></button>
+<button id="full" class="ic" title="全屏" aria-label="全屏"></button>
+</header>
+<main id="title">
+<div class="logo"><img src="icon.svg" alt=""><span>ECHOES IN THE FOG</span></div>
+<h1>雾港回声</h1>
+<p>母亲去世八年后，<br>我在海上收到了她的晚安。</p>
+<div class="titleact"><button class="gold" id="start">开始航行</button><button id="sprint">计时赛</button></div><div class="retry"><button id="restart" class="textbtn" hidden>重新开始</button></div>
+</main>
+<div id="foot"><span>1998.10.17</span><i></i>雾港群岛</div>
+<section id="hud" hidden>
+ <div id="objective"><span class="kicker" id="chapter">夜航</span><strong id="mission"></strong><span id="details"></span></div>
+ <div id="compass"><div id="ticks"></div><b id="heading"></b></div>
+ <div id="target"><span id="loc"></span><span id="diamond"></span></div>
+ <button id="interact" class="gold" hidden></button>
+ <div id="caption" role="status"></div>
+ <div id="warn" role="status"></div>
+ <div id="meters"><button id="chart" title="打开航海图 (M)" aria-label="航海图"><canvas id="mini" width="290" height="290"></canvas><span>海图</span></button><div id="spd"><strong id="knots">0.0</strong> kn</div></div>
+ <div id="bar"><button id="auto"></button><button id="view"></button><button id="book"></button><button id="pause" title="暂停" aria-label="暂停"></button></div>
+ <div id="tips"><kbd>W S</kbd> 进退　<kbd>A D</kbd> 转舵　<kbd>空格</kbd> 刹船　<kbd>拖动</kbd> 环视</div>
+ <div id="touch">
+  <div><button data-key="left" aria-label="向左转舵">左舵</button><button data-key="right" aria-label="向右转舵">右舵</button></div>
+  <div><button data-key="down" aria-label="减速倒船">倒船</button><button data-key="up" aria-label="前进">前进</button></div>
+ </div>
+</section>
+<div id="layer" hidden><article role="dialog" aria-modal="true" aria-labelledby="modalTitle" id="panel"></article></div>
+<div id="loading" aria-live="polite"><img src="icon.svg" width="64" alt=""><p>正在驶入雾港</p></div>
+<script type="module" src="game.js"></script>
+</body></html>
